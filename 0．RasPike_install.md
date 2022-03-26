@@ -9,7 +9,7 @@
 <br><br>
 
 ## 2．全体の流れ
-1. PC側に必要なソフトウェアをインストールします。（[PC環境構築](https://github.com/ytoi/ev3rt_aspsim_raspi_linux/wiki/1．PC_win10_setup)）
+1. PC側に必要なソフトウェアをインストールします。（[PC環境構築](1．PC_win10_setup)）
 1. RaspberryPi側の環境を構築します。（[Raspberry Pi環境構築](https://github.com/ytoi/ev3rt_aspsim_raspi_linux/wiki/2．Raspi_setup)）
 1. SPIKE側の環境を構築します。（[SPIKE環境構築](https://github.com/ytoi/ev3rt_aspsim_raspi_linux/wiki/3．spike_setup)）
 1. Raspberry Piと、SPIKEを接続させます。（[Raspberry PiとSPIKEの接続](https://github.com/ytoi/ev3rt_aspsim_raspi_linux/wiki/4．connect_raspi_spike)）
