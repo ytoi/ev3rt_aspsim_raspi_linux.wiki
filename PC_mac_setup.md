@@ -7,11 +7,13 @@
         
 1. 以下のURLにアクセスしてください。<br>
 https://www.raspberrypi.com/software/
-1. Windows用のインストーラーをダウンロードしてください。<br>
+1. Mac用のインストーラーをダウンロードしてください。<br>
 ※この資料作成時では、ver1.7.1 が最新バージョンです。
-1. ダウンロードした、インストーラーを実行してください。
-1. Raspberry Pi Imagerの画面が起動すれば、インストールは終了です。
-![1-1-RaspberryPIImagerのインストール](https://user-images.githubusercontent.com/5668197/159108282-af955812-4ee6-45d6-84db-be64e91874a8.png)
+1. ダウンロードした、dmgファイルを開きます。
+開いたWindowでRaspberry Pi ImagerをAppicationにコピーしてください。
+![RasberryPiインストール](https://user-images.githubusercontent.com/790672/160262443-99e440e0-fa25-46f2-b562-a6f349b2b652.png)
+1. Finderを開き、「移動」->「アプリケーション」を開いて、中に「Rasberry Pi Imager」があればインストール完了です
+
 <br><br>
 
 ### ・VNC Viewのインストール
@@ -20,13 +22,15 @@ Raspberry Piに直接ディスプレイや、キーボードを接続して操�
         
 1. 以下のURLにアクセスしてください。<br>
 https://www.realvnc.com/en/connect/download/viewer/
-1. Windows用のインストーラーをダウンロードしてください。<br>
-※この資料作成時では、ver6.22.207が最新バージョンです。
-![1-2-1-VNC Viewのインストール_Moment](https://user-images.githubusercontent.com/5668197/158602692-8904b6f8-3a27-4bb2-9214-ae124bbcd6ae.jpg)
+1. Mac用のインストーラーをダウンロードしてください。<br>
+※この資料作成時では、ver6.21が最新バージョンです。Intel用のバイナリですが、M1 Macでも動作します。
+
 1. ダウンロードした、インストーラーを実行してください。
 1. PC画面左下の「スタート」をクリックし「RealVNC」内の「VNCViewer」をクリックしてください。
-1. VNC Viewerの画面が起動すれば、インストールは終了です。
-![1-2-2-VNC Viewのインストール_Moment(2)](https://user-images.githubusercontent.com/5668197/158602771-6583c1d1-6782-4004-9de1-d0354c0b6cd6.jpg)
+![VNCのインストール](https://user-images.githubusercontent.com/790672/160262697-60aaf397-3844-4fdf-b181-fdd83ba40f16.png)
+1. ダウンロードされたファイルを開き、VNC ViewerをApplicationフォルダにコピーすれば終了です。
+![VNCの](https://user-images.githubusercontent.com/790672/160262777-6bde7493-8cd2-4a9a-9743-144c5f508ed9.png)
+
 <br><br>
 
 ### ・SPIKEアプリのインストール<br>
