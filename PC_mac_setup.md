@@ -38,30 +38,37 @@ SPIKEのファームウェアを最新にするために、SPIKEアプリをイ�
 
 1. 以下のURLにアクセスしてください。<br>
 https://education.lego.com/ja-jp/downloads/spike-app/software
-1. Windows用のインストーラーをダウンロードしてください。<br>
+1. Mac用のインストーラーをダウンロードしてください。<br>
 SPIKEアプリには、MicroSoftStoreアプリと、ダウンロード版のアプリの2種類があります。<br>
 アプリのバージョンを固定するために、ダウンロード版をお勧めします。<br>
 「ダウンロードインストーラー」をクリックしてください。<br>
-※この資料作成時では、ver2.0.4が最新バージョンです。
-![1-3-1-SPIKEアプリのインストール1_Moment](https://user-images.githubusercontent.com/5668197/158602839-0daeca2c-77f7-43b8-88b0-b418ed2c44e3.jpg)
-1. ダウンロードした、インストーラーを実行してください。
-1. SPIKEアプリが起動すれば、インストールは終了です。
-![1-3-2-SPIKEアプリのインストール1_Moment(2)](https://user-images.githubusercontent.com/5668197/158602878-1c457633-b26d-428e-a974-54ae683c4de6.jpg)
+※この資料作成時では、ver2.0.5が最新バージョンです。
+![SPIKEアプリケーションのダウンロード](https://user-images.githubusercontent.com/790672/160262998-39f6e378-56fe-4f0f-8d27-61d1ad295d65.png)
+1. ダウンロードしたファイルを開いて、SPIKEプログラムをApplicationsフォルダに入れます
+![SPIKEプログラムのコピー](https://user-images.githubusercontent.com/790672/160263053-30636ee7-8209-4675-9eee-3751d0353017.png)
+1. Finderを開き、「アプリケーション」-> 「SPIKE」を選択してダブルクリックします
+- 起動中に```"SPIKEはインターネットからダウンロードされたアプリケーションです。開いてもよろしいですか？"```と出ますので、「開く」を選択して下さい。
+- インターネットへのアクセスについても聞かれる場合があります。「許可する」を選択してください。
+1. アプリが起動すれば、インストールは終了です。
+![SPIKE起動画面](https://user-images.githubusercontent.com/790672/160263310-160ba314-84c8-463d-a9f9-c355dd221f61.png)
 <br><br>
 
 ### ・Mu Editor
-SPIKEに、RasPike用のPythonプログラムを書き込むために、Mu Editorをインストールします。<br>
-この後に記載する、Visual Studio Codeを利用する場合には、インストールは不要です。
+SPIKEに、RasPike用のPythonプログラムを書き込むために、Mu Editorをインストールします。Mu Editorを使った方法がETロボコンとしての標準方法です。<br>
 
 1. 以下のURLにアクセスしてください。<br>
 https://codewith.mu/
 1. Windows用のインストーラーをダウンロードしてください。<br>
 ※この資料作成時では、ver1.1.1が最新バージョンです。
-![1-5-1-MU Editorのインストール_Moment](https://user-images.githubusercontent.com/5668197/158608376-9d4c7aab-2d9b-480f-9e45-6404d1af7c14.jpg)
-![1-5-2-MU Editorのインストール_Moment(2)](https://user-images.githubusercontent.com/5668197/158608391-ede56d65-9724-4844-896a-371668f28f9d.jpg)
-1. ダウンロードした、インストーラーを実行してください。
+![Mu Editorのダウンロード](https://user-images.githubusercontent.com/790672/160263529-fa01d9ff-5806-4f31-a854-d12bcf3bb00a.png)
+![Mu Editor Mac版のダウンロード](https://user-images.githubusercontent.com/790672/160263600-55afa6f8-2346-47ad-8173-7b61712e8028.png)
+
+1. ダウンロードしたファイルをダブルクリックします。確認画面が出ますので、「Agree」を押してください。
+1. 以下の画面が出ますので、Mu EditorをApplicationsのアイコンにドラッグしてコピーしてください
+![Mu Editorをコピーする](https://user-images.githubusercontent.com/790672/160263661-3e36c55c-45ee-47fd-8c66-251387997f03.png)
+1. Finderから「移動」->「アプリケーション」->「Mu Editor」を開いてください
 1. Mu Editorが起動します。途中にモード選択画面が表示されます。"Lego MicroPython"を選択してください。<br>
-![1-5-3-MU Editorのインストール_Moment(3)](https://user-images.githubusercontent.com/5668197/158608411-aff31870-9f10-4eea-ae20-4d5205e9cc27.jpg)
+![モード選択画面](https://user-images.githubusercontent.com/790672/160263721-ca052ed5-8eb7-4b00-9bf2-e022bfd67799.png)
 エディタ画面が表示すれば、インストールは終了です。（最初の起動には少々時間がかかります。）
 ![1-5-4-MU Editorのインストール_Moment(4)](https://user-images.githubusercontent.com/5668197/158608434-1c2e9ce5-b721-43dc-a37e-2bc45e7513b9.jpg)
 <br><br>
